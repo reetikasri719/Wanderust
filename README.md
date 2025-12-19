@@ -16,10 +16,6 @@ Modular architecture enabling clean separation of concerns. Dynamic rendering wi
 
 🛠 Installation & Setup
 
-Clone the repository:
-
-git clone https://github.com/pra90mathur/wanderlust-project.git cd wanderlust-project
-
 Install dependencies:
 
 npm install Create your configuration/environment variables (e.g., MONGO_URI, PORT, SESSION_SECRET). Create a file like .env (if using dotenv) or edit cloudconfig.js. Start the development server:
